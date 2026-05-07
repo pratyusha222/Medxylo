@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medxylo | High Efficacy Medicines</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="top-gradient-bg">
+        <nav class="navbar">
+            <div class="logo">Medxylo</div>
+            <ul class="nav-links">
+                <li class="dropdown">
+                    <a href="#">Medicines <i class="fa-solid fa-chevron-down text-sm"></i></a>
+                    <ul class="dropdown-content">
+                        <li><a href="#">Prescription</a></li>
+                        <li><a href="#">Over the Counter</a></li>
+                        <li><a href="#">First Aid</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Supplements <i class="fa-solid fa-chevron-down text-sm"></i></a>
+                    <ul class="dropdown-content">
+                        <li><a href="#">Vitamins</a></li>
+                        <li><a href="#">Proteins</a></li>
+                        <li><a href="#">Herbal</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Baby Care</a></li>
+                <li><a href="#">Personal Care</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href="#" aria-label="Cart"><i class="fa-solid fa-cart-shopping"></i></a>
+
+                <button id="open-login-btn" class="btn-outline">Log In</button>
+
+                <div id="user-profile" class="dropdown" style="display: none; align-items: center; cursor: pointer;">
+                    <img id="user-avatar" src="" alt="Profile Picture" style="width: 35px; height: 35px; border-radius: 50%; border: 2px solid #0056b3; object-fit: cover;">
+
+                    <ul class="dropdown-content profile-dropdown">
+                        <li><a href="#" id="view-orders-btn"><i class="fa-solid fa-box"></i> Order History</a></li>
+                        <li><a href="#" id="sign-out-btn"><i class="fa-solid fa-right-from-bracket"></i> Sign Out</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+n        <header class="hero">
+            <div class="hero-content">
+                <h1>High Efficacy<br>Medicines</h1>
+                <p>✓ Recommended by top healthcare professionals</p>
+                <p>✓ Genuine & verified products for your health</p>
+                <p>✓ Fast, secure delivery to your doorstep</p>
+                <button class="btn-dark">Shop Now</button>
+            </div>
+            <div class="hero-image">
+                <div class="mock-image">Featured Health Essentials</div>
+            </div>
+        </header>
+    </div>
+
+    <section class="categories">
+        <h2>Shop by Health Concern</h2>
+        <div class="category-grid">
+            <div class="category-card"><i class="fa-solid fa-heart-pulse"></i><p>Heart Health</p></div>
+            <div class="category-card"><i class="fa-solid fa-bone"></i><p>Bone & Joint</p></div>
+            <div class="category-card"><i class="fa-solid fa-brain"></i><p>Mental Focus</p></div>
+            <div class="category-card"><i class="fa-solid fa-lungs"></i><p>Respiratory</p></div>
+            <div class="category-card"><i class="fa-solid fa-child-reaching"></i><p>Immunity</p></div>
+            <div class="category-card"><i class="fa-solid fa-eye"></i><p>Eye Care</p></div>
+        </div>
+    </section>
+
+    <section class="best-sellers">
+        <h2>Our Best Sellers</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-image mock-image-small">Paracetamol 500mg</div>
+                <h3 class="product-title">Paracetamol 500mg Tablet</h3>
+                <p class="product-desc">Fever & Pain Relief</p>
+                <div class="ratings">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                </div>
+                <p class="price">₹ 45</p>
+                <button class="btn-dark full-width">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="product-image mock-image-small">Vitamin D3</div>
+                <h3 class="product-title">Vitamin D3 60K Capsules</h3>
+                <p class="product-desc">Bone & Joint Health</p>
+                <div class="ratings">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="price">₹ 120</p>
+                <button class="btn-dark full-width">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="product-image mock-image-small">Omega 3</div>
+                <h3 class="product-title">Omega 3 Fish Oil</h3>
+                <p class="product-desc">Heart & Brain Support</p>
+                <div class="ratings">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><i class="fa-regular fa-star"></i>
+                </div>
+                <p class="price">₹ 450</p>
+                <button class="btn-dark full-width">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="feature-item">
+            <i class="fa-solid fa-truck-fast"></i>
+            <h3>Express Delivery</h3>
+            <p>Get your medicines delivered within 24 hours.</p>
+        </div>
+        <div class="feature-item">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>100% Genuine</h3>
+            <p>Directly sourced from verified manufacturers.</p>
+        </div>
+        <div class="feature-item">
+            <i class="fa-solid fa-headset"></i>
+            <h3>24/7 Support</h3>
+            <p>Our pharmacists are always here to help you.</p>
+        </div>
+    </section>
+
+    <div class="bottom-gradient-bg">
+        <section class="newsletter">
+            <h2>Stay Healthy, Stay Informed</h2>
+            <p>Subscribe to our newsletter for health tips and exclusive discounts.</p>
+            <div class="newsletter-form">
+                <input type="email" placeholder="Enter your email address">
+                <button class="btn-dark">Subscribe</button>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-links">
+                <a href="#">About Us</a>
+                <a href="#">Contact Us</a>
+                <a href="#">Shipping Policy</a>
+                <a href="#">Return Policy</a>
+                <a href="#">FAQs</a>
+            </div>
+            <p>© 2026 Medxylo. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <div id="login-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <span id="close-modal" class="close-btn">&times;</span>
+            <h2 style="margin-bottom: 20px; text-align: center;">Welcome to Medxylo</h2>
+            
+            <div style="display: flex; justify-content: center; margin-bottom: 20px;">
+                <div id="g_id_onload" data-client_id="474325241209-6ggo3cc0ppluddccicbnf5er7u6dmnda.apps.googleusercontent.com" data-callback="handleCredentialResponse"></div>
+                <div class="g_id_signin" data-type="standard" data-theme="outline" data-text="sign_in_with" data-shape="rectangular" data-logo_alignment="center" data-width="250"></div>
+            </div>
+
+            <div class="divider"><span>OR</span></div>
+
+            <form class="auth-form" onsubmit="event.preventDefault();">
+                <input type="text" placeholder="Email or Phone Number" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit" class="btn-dark full-width">Log In / Sign Up</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Orders modal moved outside login modal for correct DOM structure -->
+    <div id="orders-modal" class="modal-overlay hidden">
+        <div class="modal-content" style="max-width: 600px;">
+            <span id="close-orders-modal" class="close-btn">&times;</span>
+            <h2 style="margin-bottom: 20px;">Your Order History</h2>
+
+            <div class="orders-list">
+                <table class="orders-table">
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Date</th>
+                            <th>Items</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#MDX-1042</td>
+                            <td>May 5, 2026</td>
+                            <td>Paracetamol 500mg (2)</td>
+                            <td><span class="status delivered">Delivered</span></td>
+                        </tr>
+                        <tr>
+                            <td>#MDX-0988</td>
+                            <td>Apr 12, 2026</td>
+                            <td>Vitamin D3 60K</td>
+                            <td><span class="status delivered">Delivered</span></td>
+                        </tr>
+                        <tr>
+                            <td>#MDX-0815</td>
+                            <td>Jan 22, 2026</td>
+                            <td>Omega 3 Fish Oil</td>
+                            <td><span class="status delivered">Delivered</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div id="chatbot-container">
+        <div id="chatbot-window" class="hidden">
+            <div class="chat-header">
+                <h4>Medxylo Assistant</h4>
+                <button id="close-chat">&times;</button>
+            </div>
+            <div class="chat-body" id="chat-body">
+                <div class="message bot">Hello! How can I help you find your medicines today?</div>
+            </div>
+            <div class="chat-footer">
+                <input type="text" id="chat-input" placeholder="Type your symptom or medicine...">
+                <button id="send-chat"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </div>
+        <button id="chatbot-toggle">
+            <i class="fa-solid fa-comment-medical"></i> Chat
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
